@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://romgta67-beep.github.io/rainy-desk-study/sitemap.xml
